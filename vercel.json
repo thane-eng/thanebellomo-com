@@ -1,24 +1,41 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
   "redirects": [
-    { "source": "/courage-economy", "destination": "https://thecourageeconomy.net/", "permanent": true },
-    { "source": "/courage-economy/", "destination": "https://thecourageeconomy.net/", "permanent": true },
-    { "source": "/courage-economy/:path*", "destination": "https://thecourageeconomy.net/:path*", "permanent": true },
-    { "source": "/the-courage-economy", "destination": "https://thecourageeconomy.net/", "permanent": true },
-    { "source": "/the-courage-economy/:path*", "destination": "https://thecourageeconomy.net/:path*", "permanent": true },
+    { "source": "/about", "destination": "/#about", "permanent": true },
+    { "source": "/about/", "destination": "/#about", "permanent": true },
+
+    { "source": "/book", "destination": "https://www.thecourageeconomy.net/book", "permanent": true },
+    { "source": "/book/", "destination": "https://www.thecourageeconomy.net/book", "permanent": true },
+    { "source": "/books", "destination": "https://www.thecourageeconomy.net/book", "permanent": true },
+    { "source": "/books/", "destination": "https://www.thecourageeconomy.net/book", "permanent": true },
+
+    { "source": "/courage-economy", "destination": "https://www.thecourageeconomy.net/", "permanent": true },
+    { "source": "/courage-economy/", "destination": "https://www.thecourageeconomy.net/", "permanent": true },
+    { "source": "/courage-economy/:path*", "destination": "https://www.thecourageeconomy.net/:path*", "permanent": true },
+    { "source": "/the-courage-economy", "destination": "https://www.thecourageeconomy.net/", "permanent": true },
+    { "source": "/the-courage-economy/:path*", "destination": "https://www.thecourageeconomy.net/:path*", "permanent": true },
+    { "source": "/lie-economy", "destination": "https://www.thecourageeconomy.net/lie-economy", "permanent": true },
+    { "source": "/lie-economy/", "destination": "https://www.thecourageeconomy.net/lie-economy", "permanent": true },
+
     { "source": "/diagnostic", "destination": "https://diagnostic.thecourageeconomy.net/", "permanent": true },
     { "source": "/diagnostic/", "destination": "https://diagnostic.thecourageeconomy.net/", "permanent": true },
     { "source": "/diagnostic/:path*", "destination": "https://diagnostic.thecourageeconomy.net/:path*", "permanent": true },
-    { "source": "/lie-economy", "destination": "https://thecourageeconomy.net/lie-economy", "permanent": true },
-    { "source": "/lie-economy/", "destination": "https://thecourageeconomy.net/lie-economy", "permanent": true },
     { "source": "/inventory", "destination": "https://diagnostic.thecourageeconomy.net/inventory.html", "permanent": true },
-    { "source": "/book", "destination": "https://thecourageeconomy.net/book", "permanent": true },
-    { "source": "/book/", "destination": "https://thecourageeconomy.net/book", "permanent": true },
-    { "source": "/about/", "destination": "/#about", "permanent": false },
-    { "source": "/about", "destination": "/#about", "permanent": false }
-  ],
-  "rewrites": [
-    { "source": "/contact", "destination": "/contact.html" }
+
+    { "source": "/services", "destination": "https://www.thecourageeconomy.net/work", "permanent": true },
+    { "source": "/services/", "destination": "https://www.thecourageeconomy.net/work", "permanent": true },
+    { "source": "/service", "destination": "https://www.thecourageeconomy.net/work", "permanent": true },
+    { "source": "/service/", "destination": "https://www.thecourageeconomy.net/work", "permanent": true },
+
+    { "source": "/speaker", "destination": "/contact", "permanent": true },
+    { "source": "/speaker/", "destination": "/contact", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact", "permanent": true },
+    { "source": "/contact-us/", "destination": "/contact", "permanent": true },
+
+    { "source": "/press-media", "destination": "/", "permanent": true },
+    { "source": "/press-media/", "destination": "/", "permanent": true },
+
+    { "source": "/blog", "destination": "https://www.thecourageeconomy.net/field-notes", "permanent": true },
+    { "source": "/blog/", "destination": "https://www.thecourageeconomy.net/field-notes", "permanent": true }
   ]
 }

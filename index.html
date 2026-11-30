@@ -3,17 +3,30 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Thane Bellomo | Architect of the Courage Economy</title>
-  <meta name="description" content="Thane Bellomo works with senior leaders who are done buying harmony with comfortable lies. The Courage Economy lives at thecourageeconomy.net." />
+  <title>Thane Bellomo | Author of The Courage Economy · Executive Coach</title>
+  <meta name="description" content="Thane Bellomo is an executive coach and the author of The Courage Economy: Why Companies Lie and How to Change Yours. Take the free Courage Economy Diagnostic or book a call." />
   <link rel="canonical" href="https://www.thanebellomo.com/" />
-  <meta property="og:title" content="Thane Bellomo | Architect of the Courage Economy" />
-  <meta property="og:description" content="Executive coaching and organizational work. The framework, book, and tools live at thecourageeconomy.net." />
+  <meta property="og:title" content="Thane Bellomo | Author of The Courage Economy" />
+  <meta property="og:description" content="The Courage Economy: Why Companies Lie and How to Change Yours. Executive coaching and organizational work for leaders done buying harmony with comfortable lies." />
   <meta property="og:url" content="https://www.thanebellomo.com/" />
-  <meta property="og:image" content="https://thecourageeconomy.net/brand/thane-portrait.jpg" />
+  <meta property="og:image" content="https://www.thecourageeconomy.net/brand/thane-portrait.jpg" />
   <meta name="theme-color" content="#0a1f3d" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "The Courage Economy: Why Companies Lie and How to Change Yours",
+    "author": { "@type": "Person", "name": "Thane Bellomo", "url": "https://www.thanebellomo.com/" },
+    "publisher": { "@type": "Organization", "name": "Bellomo Leadership LLC" },
+    "datePublished": "2026-10-15",
+    "image": "https://www.thecourageeconomy.net/brand/book-cover.jpg",
+    "url": "https://www.thecourageeconomy.net/book",
+    "sameAs": "https://www.amazon.com/dp/B0H9Y56TPG"
+  }
+  </script>
   <style>
     :root { --navy:#0a1f3d; --paper:#e8e4dc; --paper-dim:#b8b4ac; --gold:#c9a052; --ink:#071422; --muted:#8f8a80; }
     * { box-sizing: border-box; }
@@ -21,9 +34,9 @@
     body { font-family: Inter, system-ui, sans-serif; background: var(--navy); color: var(--paper); line-height: 1.55; }
     a { color: inherit; }
     .wrap { max-width: 980px; margin: 0 auto; padding: 28px 22px 64px; }
-    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .brand { font-family: "Playfair Display", Georgia, serif; font-size: 1.15rem; letter-spacing: -0.02em; text-decoration: none; }
-    nav { display: flex; gap: 18px; font-size: 0.9rem; color: var(--paper-dim); }
+    nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; color: var(--paper-dim); }
     nav a { text-decoration: none; }
     nav a:hover { color: var(--gold); }
     .hero { display: grid; gap: 36px; margin-top: 56px; }
@@ -33,20 +46,35 @@
     h1 em { font-style: italic; color: #ddc07a; }
     .rule { width: 56px; height: 2px; background: var(--gold); margin: 22px 0; }
     .lede { font-size: 1.15rem; color: var(--paper-dim); max-width: 36rem; }
+    .lede cite { font-style: italic; color: var(--paper); }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; text-decoration: none; border-radius: 2px; font-weight: 600; font-size: 0.92rem; }
     .btn-gold { background: var(--gold); color: var(--ink); }
     .btn-outline { border: 1px solid color-mix(in srgb, var(--paper) 22%, transparent); color: var(--paper); }
     .btn-ghost { color: var(--paper-dim); }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .btn-outline:hover { border-color: var(--gold); }
+    .note { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
     .photo { width: 100%; height: auto; aspect-ratio: 1400 / 788; object-fit: contain; object-position: left center; background: #8a8a8a; border: 1px solid color-mix(in srgb, var(--paper) 12%, transparent); }
     .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: color-mix(in srgb, var(--paper) 12%, transparent); margin-top: 56px; border: 1px solid color-mix(in srgb, var(--paper) 12%, transparent); }
     .stats div { background: var(--navy); padding: 18px 16px; }
     .stats strong { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 1.6rem; }
     .stats span { color: var(--muted); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
-    .about { margin-top: 72px; max-width: 40rem; color: var(--paper-dim); }
-    .about h2 { font-family: "Playfair Display", Georgia, serif; color: var(--paper); font-size: 2rem; margin: 0 0 16px; }
+    section h2 { font-family: "Playfair Display", Georgia, serif; color: var(--paper); font-size: 2rem; line-height: 1.15; margin: 0 0 16px; }
+    .book { margin-top: 80px; display: grid; gap: 36px; }
+    @media (min-width: 800px) { .book { grid-template-columns: 240px 1fr; align-items: start; } }
+    .cover { width: 100%; max-width: 240px; height: auto; aspect-ratio: 681 / 1000; display: block; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+    .book p { color: var(--paper-dim); max-width: 38rem; }
+    .quotes { display: grid; gap: 14px; margin: 24px 0 0; padding: 0; list-style: none; }
+    .quotes li { border-left: 2px solid var(--gold); padding: 2px 0 2px 16px; }
+    .quotes q { display: block; color: var(--paper); font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 1.08rem; line-height: 1.4; }
+    .quotes span { display: block; color: var(--muted); font-size: 0.82rem; margin-top: 4px; }
+    .diag { margin-top: 80px; padding: 32px 28px; border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent); background: color-mix(in srgb, var(--paper) 4%, transparent); }
+    .diag p { color: var(--paper-dim); max-width: 40rem; }
+    .about { margin-top: 80px; max-width: 40rem; color: var(--paper-dim); }
     footer { margin-top: 72px; color: var(--muted); font-size: 0.82rem; display: flex; flex-wrap: wrap; gap: 12px 24px; }
     footer a { color: var(--paper-dim); text-decoration: none; }
+    footer a:hover { color: var(--gold); }
   </style>
 </head>
 <body>
@@ -54,40 +82,84 @@
     <header>
       <a class="brand" href="/">Thane Bellomo</a>
       <nav>
-        <a href="https://thecourageeconomy.net">Courage Economy</a>
+        <a href="#book">The Book</a>
+        <a href="https://diagnostic.thecourageeconomy.net">Diagnostic</a>
+        <a href="https://www.thecourageeconomy.net">Courage Economy</a>
         <a href="/contact">Contact</a>
       </nav>
     </header>
+
     <section class="hero">
       <div>
         <p class="eyebrow">Bellomo Leadership</p>
         <h1>Thane<br /><em>Bellomo</em></h1>
         <div class="rule"></div>
         <p class="lede">Architect of the Courage Economy. Executive coaching that does not let you off the hook.</p>
-        <p class="lede">The book, the diagnostic, and the work live at thecourageeconomy.net.</p>
+        <p class="lede">Author of <cite>The Courage Economy: Why Companies Lie and How to Change Yours</cite>.</p>
         <div class="actions">
-          <a class="btn btn-gold" href="https://thecourageeconomy.net">The Courage Economy</a>
-          <a class="btn btn-outline" href="https://www.amazon.com/dp/B0H9Y56TPG" target="_blank" rel="noreferrer">Available now on Amazon!</a>
-          <a class="btn btn-ghost" href="/contact">Work with Thane</a>
+          <a class="btn btn-gold" href="https://diagnostic.thecourageeconomy.net">Take the free diagnostic</a>
+          <a class="btn btn-outline" href="https://calendly.com/thanebellomo" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0H9Y56TPG" target="_blank" rel="noreferrer">Get the book on Amazon →</a>
         </div>
       </div>
-      <img class="photo" src="https://thecourageeconomy.net/brand/thane-portrait.jpg" alt="Thane Bellomo" width="1400" height="788" />
+      <img class="photo" src="https://www.thecourageeconomy.net/brand/thane-portrait.jpg" alt="Thane Bellomo" width="1400" height="788" />
     </section>
+
     <div class="stats">
       <div><strong>25+</strong><span>years in the work</span></div>
       <div><strong>Nuclear</strong><span>safety rooms</span></div>
       <div><strong>C-suite</strong><span>and the floor</span></div>
     </div>
+
+    <section class="book" id="book">
+      <a href="https://www.amazon.com/dp/B0H9Y56TPG" target="_blank" rel="noreferrer">
+        <img class="cover" src="https://www.thecourageeconomy.net/brand/book-cover.jpg" alt="The Courage Economy: Why Companies Lie and How to Change Yours, by Thane Bellomo" width="681" height="1000" loading="lazy" />
+      </a>
+      <div>
+        <p class="eyebrow">The book · Available now</p>
+        <h2>The Courage Economy: Why Companies Lie and How to Change Yours</h2>
+        <p>Every organization pays a tax that never shows up on the P&amp;L: meetings where everyone agrees and no one believes, initiatives called strategic that no one funds, good people who stop speaking up and then stop showing up. The Courage Economy shows leaders how to redesign work so that telling the truth becomes the rational choice, not the brave exception.</p>
+        <ul class="quotes">
+          <li><q>Most leaders try to fix silence by asking people to be braver. Thane Bellomo shows why that never works, and how to redesign work so that telling the truth becomes the rational choice.</q><span>Dr. David Burkus, author of <em>Best Team Ever</em></span></li>
+          <li><q>Bellomo frames the three states of an organizational culture so clearly that a leader can leverage them the same day.</q><span>Gregg Ward, The Center for Respectful Leadership; author of <em>The Respectful Leader</em></span></li>
+          <li><q>What lies do we tell at work and why, what is the cost, and what would our organizations look like without those lies?</q><span>Kathryn Zukof, author of <em>The Hard and Soft Sides of Change Management</em></span></li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://www.amazon.com/dp/B0H9Y56TPG" target="_blank" rel="noreferrer">Buy on Amazon</a>
+          <a class="btn btn-outline" href="https://www.thecourageeconomy.net/downloads/courage-economy-book-sample.pdf">Read a free sample</a>
+          <a class="btn btn-ghost" href="https://www.thecourageeconomy.net/book">More about the book →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="diag" id="diagnostic">
+      <p class="eyebrow">Start here</p>
+      <h2>See what comfortable silence is costing your organization.</h2>
+      <p>The Courage Economy Diagnostic scores your organization across the five elements (Important Work, Curiosity, Challenge, Trust and Community) and estimates the annual dollar drag of the Lie Economy. Confidential, and free.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://diagnostic.thecourageeconomy.net">Take the diagnostic</a>
+        <a class="btn btn-outline" href="https://calendly.com/thanebellomo" target="_blank" rel="noreferrer">Review your results with Thane</a>
+      </div>
+      <p class="note">35 questions · 15–20 minutes</p>
+    </section>
+
     <section class="about" id="about">
       <h2>The work</h2>
       <p>Most organizations do not have a strategy problem. They have a courage problem. Leaders say the right things about honesty, merit, and development. The system rewards the opposite.</p>
       <p>Thane spent 25 years watching that pattern from the inside — Fortune 500 consulting and 15 years leading organizational development in the nuclear industry, where silence is not a metaphor.</p>
       <p>He works with C-suite and VP-level leaders who are done buying harmony with comfortable lies.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://calendly.com/thanebellomo" target="_blank" rel="noreferrer">Book a call</a>
+        <a class="btn btn-ghost" href="https://www.thecourageeconomy.net/work">How the work runs →</a>
+      </div>
     </section>
+
     <footer>
       <span>© <span id="y"></span> Bellomo Leadership LLC</span>
-      <a href="https://thecourageeconomy.net">thecourageeconomy.net</a>
+      <a href="https://www.thecourageeconomy.net">thecourageeconomy.net</a>
+      <a href="https://diagnostic.thecourageeconomy.net">Diagnostic</a>
       <a href="https://thane.substack.com">Substack</a>
+      <a href="https://www.youtube.com/@thanebellomo">Podcast on YouTube</a>
       <a href="https://www.linkedin.com/in/thanebellomo/">LinkedIn</a>
       <a href="/contact">Contact</a>
     </footer>
