@@ -22,14 +22,16 @@
     { "source": "/services/", "destination": "https://www.thecourageeconomy.net/work?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/service", "destination": "https://www.thecourageeconomy.net/work?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/service/", "destination": "https://www.thecourageeconomy.net/work?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
-    { "source": "/speaker", "destination": "/contact", "permanent": true },
-    { "source": "/speaker/", "destination": "/contact", "permanent": true },
-    { "source": "/contact-us", "destination": "/contact", "permanent": true },
-    { "source": "/contact-us/", "destination": "/contact", "permanent": true },
+    { "source": "/speaker", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
+    { "source": "/speaker/", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
+    { "source": "/contact-us", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
+    { "source": "/contact-us/", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/press-media", "destination": "https://www.thecourageeconomy.net/?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/press-media/", "destination": "https://www.thecourageeconomy.net/?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/blog", "destination": "https://www.thecourageeconomy.net/field-notes?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
     { "source": "/blog/", "destination": "https://www.thecourageeconomy.net/field-notes?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
-    { "source": "/((?!contact|favicon|apple-touch-icon|robots\\.txt|sitemap\\.xml).*)", "destination": "https://www.thecourageeconomy.net/?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true }
+    { "source": "/contact", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
+    { "source": "/contact/", "destination": "https://www.thecourageeconomy.net/contact?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true },
+    { "source": "/((?!favicon|apple-touch-icon|robots\\.txt|sitemap\\.xml).*)", "destination": "https://www.thecourageeconomy.net/?utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect", "permanent": true }
   ]
 }
