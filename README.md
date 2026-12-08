@@ -15,8 +15,8 @@ WordPress files stay in Box as an archive. They are not this site.
 ## Redirect (Dec 2026)
 
 thanebellomo.com is being retired as a standalone site. `vercel.json` sends every path
-(except `/contact`, which thecourageeconomy.net/work still links to, plus icons, robots.txt
-and sitemap.xml) to https://www.thecourageeconomy.net with
+(except icons, robots.txt and sitemap.xml; `/contact` goes to
+thecourageeconomy.net/contact) to https://www.thecourageeconomy.net with
 `utm_source=thanebellomo.com&utm_medium=referral&utm_campaign=legacy-domain-redirect`,
 so GA4 in the Courage Economy property shows how many visits still arrive via the old domain.
 Keep the domain registered and leave the email DNS records alone.
